@@ -1,0 +1,143 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><title>Clean Feed Characters</title>
+<link href="https://fonts.googleapis.com/css2?family=Nunito:wght@600;700;800;900&display=swap" rel="stylesheet">
+<style>
+:root{--ink:#2f2a63;--ink2:#5a5486;--line:#d9cff0;--card:#ffffffee;--accent:#6c5ce7}
+*{box-sizing:border-box;margin:0;padding:0}
+body{width:1600px;font-family:Nunito,system-ui,sans-serif;color:var(--ink);
+ background:linear-gradient(170deg,#d8e4fb 0%,#ece3f8 45%,#f8e1ec 100%);padding:56px 60px 44px}
+header{text-align:center;margin-bottom:34px}
+.kicker{font-weight:800;letter-spacing:.32em;font-size:17px;color:var(--accent);text-transform:uppercase}
+h1{font-size:76px;font-weight:900;letter-spacing:.06em;line-height:1.05;margin:8px 0 8px;color:#3b3388;text-shadow:0 3px 0 #fff}
+.sub{font-size:22px;color:var(--ink2);font-weight:700}
+.sec{display:flex;align-items:center;gap:16px;margin:30px 0 16px;font-size:20px;font-weight:900;letter-spacing:.18em;text-transform:uppercase;color:#4b4396}
+.sec:after{content:"";flex:1;height:2px;background:linear-gradient(90deg,#b9addf,transparent)}
+.grid{display:grid;grid-template-columns:repeat(4,1fr);gap:20px}
+.hero{display:grid;grid-template-columns:1.25fr 1fr;gap:20px}
+.card{background:var(--card);border:2px solid var(--line);border-radius:26px;padding:20px 22px 22px;position:relative;box-shadow:0 10px 26px -14px #6f5fb455;overflow:hidden}
+.card:before{content:"";position:absolute;left:0;right:0;top:0;height:150px;background:var(--tint,#efeafc);z-index:0}
+.art{position:relative;z-index:1;height:190px;display:flex;align-items:flex-end;justify-content:center;gap:18px}
+.art img{height:178px;image-rendering:auto;filter:drop-shadow(0 6px 4px #0000001f)}
+.art .shadow{position:absolute;bottom:2px;width:120px;height:14px;border-radius:50%;background:#00000014}
+.tag{position:absolute;top:14px;left:16px;z-index:2;font-size:12.5px;font-weight:900;letter-spacing:.12em;text-transform:uppercase;background:#fff;border-radius:999px;padding:5px 11px;color:var(--tc,#6c5ce7);border:1.5px solid currentColor}
+.name{position:relative;z-index:1;font-size:27px;font-weight:900;margin-top:12px;line-height:1.1}
+.role{font-size:15.5px;font-weight:800;color:var(--tc,#6c5ce7);margin:5px 0 10px}
+.desc{font-size:15.5px;line-height:1.45;color:#3e3a5e;font-weight:600}
+.quote{margin-top:12px;font-size:14.5px;line-height:1.4;font-style:italic;color:var(--ink2);padding-left:12px;border-left:3px solid var(--tc,#b9addf);font-weight:700}
+.hero .card{display:grid;grid-template-columns:auto 1fr;gap:26px;align-items:center;padding:24px 28px}
+.hero .card:before{height:auto;bottom:0;right:auto;width:var(--hw,300px)}
+.hero .art{height:230px;min-width:var(--aw,250px)}
+.hero .art img{height:206px}
+.hero .name{font-size:32px;margin-top:0}
+.hero .desc{font-size:16.5px}
+.outfit{display:flex;flex-direction:column;align-items:center;gap:4px}
+.outfit span{font-size:12px;font-weight:900;letter-spacing:.1em;text-transform:uppercase;color:#7a72a8}
+footer{margin-top:30px;text-align:center;font-size:15px;color:#7a72a8;font-weight:700}
+footer b{color:#4b4396}
+</style></head><body>
+<header>
+ <div class="kicker">Meet the team</div>
+ <h1>PROJECT: CLEAN FEED</h1>
+ <div class="sub">Online Community Safety Team · Monitoring Squad Training RPG</div>
+</header>
+
+<div class="hero">
+ <div class="card" style="--tint:#e5ecfd;--tc:#4f6fd6;--hw:330px;--aw:290px">
+  <div class="tag">You</div>
+  <div class="art">
+   <div class="outfit"><img src="player.png" alt=""><span>Off duty</span></div>
+   <div class="outfit"><img src="player_duty.png" alt=""><span>On duty</span></div>
+  </div>
+  <div>
+   <div class="name">The Rookie Agent</div>
+   <div class="role">New monitoring analyst · the player</div>
+   <div class="desc">It's your first day on the Online Community Safety Team. Pass the security exam, sign your contract, then gather evidence, mask personal data and route every report to the right office. You choose the name.</div>
+   <div class="quote">"Collect it carefully, report it correctly."</div>
+  </div>
+ </div>
+ <div class="card" style="--tint:#fdeee3;--tc:#d9773a;--hw:230px;--aw:190px">
+  <div class="tag">Guide</div>
+  <div class="art"><img src="bowon.png" alt="" style="height:212px"></div>
+  <div>
+   <div class="name">Anbowon</div>
+   <div class="role">Guide · security training instructor</div>
+   <div class="desc">Walks you through the controls and screens, then runs the infosec quiz drills in Security Field Training.</div>
+   <div class="quote">"First time, or feeling lost? Open the tutorial again anytime."</div>
+  </div>
+ </div>
+</div>
+
+<div class="sec">Monitoring Center</div>
+<div class="grid">
+ <div class="card" style="--tint:#ece6fb;--tc:#6a4fc9">
+  <div class="tag">Director</div>
+  <div class="art"><img src="chief.png" alt=""></div>
+  <div class="name">Han Seo-jin</div>
+  <div class="role">Director of the center</div>
+  <div class="desc">Signs your contract, hands out missions and reviews your monthly results and case reports.</div>
+  <div class="quote">"I'm counting on your judgment."</div>
+ </div>
+ <div class="card" style="--tint:#e4f5ec;--tc:#2f9a68">
+  <div class="tag">Examiner</div>
+  <div class="art"><img src="teacher.png" alt=""></div>
+  <div class="name">Oh Ji-hoon</div>
+  <div class="role">Security exam examiner</div>
+  <div class="desc">Gives the pre-appointment security exam: 10 questions, and you need 8 to pass.</div>
+  <div class="quote">"Learn the rules first. The exam goes much easier."</div>
+ </div>
+ <div class="card" style="--tint:#f3eaf7;--tc:#9a4fb0">
+  <div class="tag">Trainer</div>
+  <div class="art"><img src="edu.png" alt=""></div>
+  <div class="name">Jeong Bo-won</div>
+  <div class="role">Compliance & monitoring trainer</div>
+  <div class="desc">Teaches the compliance rules and the monitoring workflow, explains every tool on the terminal and runs the compliance quiz.</div>
+  <div class="quote">"Confused by the terminal? Just ask me."</div>
+ </div>
+ <div class="card" style="--tint:#e1f6f2;--tc:#169c86">
+  <div class="tag">Mentor</div>
+  <div class="art"><img src="mint.png" alt=""></div>
+  <div class="name">Mint</div>
+  <div class="role">Senior agent</div>
+  <div class="desc">Points out missing evidence in your current case, explains why a report was sent back and how to check the consent scope.</div>
+  <div class="quote">"Got a rejection? Come see me first."</div>
+ </div>
+</div>
+
+<div class="sec">Liaison Desks</div>
+<div class="grid">
+ <div class="card" style="--tint:#e2f1fb;--tc:#2f7fc0">
+  <div class="tag">Finance</div>
+  <div class="art"><img src="fin.png" alt=""></div>
+  <div class="name">Yun Jae-min</div>
+  <div class="role">Finance liaison desk</div>
+  <div class="desc">Handles illegal lending, investment scams and false or exaggerated ads, routed to the financial regulator.</div>
+  <div class="quote">"Bring me the case and I'll tell you where it goes."</div>
+ </div>
+ <div class="card" style="--tint:#e5e9f7;--tc:#34478f">
+  <div class="tag">Police</div>
+  <div class="art"><img src="pol.png" alt=""></div>
+  <div class="name">Baek Do-hyeon</div>
+  <div class="role">Investigation liaison · cyber detective</div>
+  <div class="desc">Passes reports with signs of crime, such as account takeover, fraud and illegal deepfakes, to the police. Briefs you in Operation Traceback.</div>
+  <div class="quote">"IP tracing is a job for investigators, with proper procedure."</div>
+ </div>
+ <div class="card" style="--tint:#e8f0fa;--tc:#3b6db3">
+  <div class="tag">Privacy</div>
+  <div class="art"><img src="kisa.png" alt=""></div>
+  <div class="name">Seo Yu-na</div>
+  <div class="role">Privacy counseling desk</div>
+  <div class="desc">Helps with exposed, leaked or stolen personal data and guides privacy-violation reports.</div>
+  <div class="quote">"Always mask personal data before you bring it in."</div>
+ </div>
+ <div class="card" style="--tint:#fbe9ef;--tc:#c4466e">
+  <div class="tag">Platform</div>
+  <div class="art"><img src="plat.png" alt=""></div>
+  <div class="name">Lee Ha-ri</div>
+  <div class="role">Platform liaison desk</div>
+  <div class="desc">Files reports on platform policy violations such as spam, unwanted ads and hate speech.</div>
+  <div class="quote">"An exact reason and URL get it handled fast."</div>
+ </div>
+</div>
+
+<footer><b>PROJECT: CLEAN FEED</b> · An educational game about safe, lawful online monitoring · All characters and events are fictional</footer>
+</body></html>

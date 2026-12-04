@@ -1,5 +1,7 @@
 <img width="3840" height="2160" alt="cleanfeed characters main" src="https://github.com/user-attachments/assets/dea50769-5d14-4fc7-936b-acbcd9af5830" />
 
+*해당 페이지는 Cleanfeed 테스터 모집및 홍보용 페이지 입니다
+
 안녕하세요.
 point spot 101 개발팀입니다.
 저희 point spot 101팀은 d.w_101 님과 함께 다양한 프로그램을 바이브 코딩으로 개발하던 중, 서로 보유한 보안 및 모니터링단 활동 경험과 지식을 활용하여 게임을 만들어 보면 어떨까 하는 생각에서 이번 프로젝트를 시작하게 되었습니다.

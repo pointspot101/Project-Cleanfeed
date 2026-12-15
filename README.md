@@ -1,6 +1,3 @@
-<img width="3840" height="2160" alt="cleanfeed characters main" src="https://github.com/user-attachments/assets/dea50769-5d14-4fc7-936b-acbcd9af5830" />
-
-<img width="3200" height="3306" alt="cleanfeed characters en" src="https://github.com/user-attachments/assets/41b9cc4b-9dc1-4eec-83f0-c29f5da0aef4" />
 
 게임 소개 및 체험 링크:https://pointspot101.github.io/Project-Cleanfeed/
 

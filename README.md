@@ -30,6 +30,6 @@
 
 **point spot 101 개발팀**
 
-<img width="3200" height="3252" alt="3 clean-feed-characters-ko" src="https://github.com/user-attachments/assets/5c718617-bd8d-4b7a-9cd7-9e1fe763d00f" />
-<img width="2160" height="2700" alt="2 clean-feed-first-day-game-ko" src="https://github.com/user-attachments/assets/31a90816-810a-42f0-acf1-2bfd13c9b8f3" />
 <img width="3840" height="2160" alt="1 clean-feed-game-intro-ko" src="https://github.com/user-attachments/assets/b680c455-06be-4f60-9fde-96ebf5a675fb" />
+<img width="2160" height="2700" alt="2 clean-feed-first-day-game-ko" src="https://github.com/user-attachments/assets/31a90816-810a-42f0-acf1-2bfd13c9b8f3" />
+<img width="3200" height="3252" alt="3 clean-feed-characters-ko" src="https://github.com/user-attachments/assets/5c718617-bd8d-4b7a-9cd7-9e1fe763d00f" />

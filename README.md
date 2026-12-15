@@ -1,6 +1,10 @@
 <img width="3840" height="2160" alt="cleanfeed characters main" src="https://github.com/user-attachments/assets/dea50769-5d14-4fc7-936b-acbcd9af5830" />
 
-**해당 페이지는 Cleanfeed 테스터 모집및 홍보용 페이지 입니다**
+<img width="3200" height="3306" alt="cleanfeed characters en" src="https://github.com/user-attachments/assets/41b9cc4b-9dc1-4eec-83f0-c29f5da0aef4" />
+
+게임 소개 및 체험 링크:https://pointspot101.github.io/Project-Cleanfeed/
+
+**해당 페이지는 Cleanfeed 홍보용 페이지 입니다**
 
 안녕하세요.
 
@@ -12,7 +16,7 @@
 
 해당 게임은 일상에서 무심코 지나칠 수 있는 도용 범죄, 악플, 타인의 개인정보 무단 유포와 각종 사이버 범죄 및 금융 범죄에 대한 사례와 조치 방법 등을 게임을 통해 풀어내고 있습니다.
 
-본 게임에 포함된 모든 미니게임은 **d.w_101** 님께서 사전에 개발해 두셨던 소스 코드를 재활용하여 제작하였습니다.
+본 게임에 포함된 모든 미니게임은 **d.w_101** 님께서 사전에 개발해 두셨던 자료를 재활용하여 제작하였습니다.
 
 지원되는 언어는 한국어, 영어, 러시아어, 일본어이며, 동일한 4개 언어의 음성도 지원하도록 하였습니다.
 
@@ -22,16 +26,10 @@
 
 앞으로도 지속적인 업데이트를 진행할 예정이며, 향후 온라인화 및 다양한 시나리오와 콘텐츠를 추가해 나갈 계획이오니 많은 관심 부탁드립니다.
 
-현재 **cleanfeed**의 **클로즈 베타 테스터**를 모집하고 있습니다.
-
-관심 있으신 분들의 많은 참여 부탁드립니다.
-
 감사합니다.
-
-**테스터 모집 설문지 링크**
-
-https://forms.gle/39kdizVQXqhY1wMH8
 
 **point spot 101 개발팀**
 
-<img width="3200" height="3306" alt="cleanfeed characters en" src="https://github.com/user-attachments/assets/41b9cc4b-9dc1-4eec-83f0-c29f5da0aef4" />
+<img width="3200" height="3252" alt="3 clean-feed-characters-ko" src="https://github.com/user-attachments/assets/5c718617-bd8d-4b7a-9cd7-9e1fe763d00f" />
+<img width="2160" height="2700" alt="2 clean-feed-first-day-game-ko" src="https://github.com/user-attachments/assets/31a90816-810a-42f0-acf1-2bfd13c9b8f3" />
+<img width="3840" height="2160" alt="1 clean-feed-game-intro-ko" src="https://github.com/user-attachments/assets/b680c455-06be-4f60-9fde-96ebf5a675fb" />

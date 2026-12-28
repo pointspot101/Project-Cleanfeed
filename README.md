@@ -1,4 +1,10 @@
 
+## 📱 CLEAN FEED 정식 출시
+
+2026년 12월 29일 Google Play에 정식 출시되었습니다. (Android)
+
+**[▶ Google Play에서 받기](https://play.google.com/store/apps/details?id=com.pointspot101.cleanfeed)**
+
 게임 소개 및 체험 링크:https://pointspot101.github.io/Project-Cleanfeed/
 
 **해당 페이지는 Cleanfeed 홍보용 페이지 입니다**

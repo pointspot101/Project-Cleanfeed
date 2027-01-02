@@ -1,9 +1,11 @@
 
 ## 📱 CLEAN FEED 정식 출시
 
-2026년 12월 29일 Google Play에 정식 출시되었습니다. (Android)
+2026년 12월 29일 Google Play(Android)에, 12월 30일 Microsoft Store(Windows)에 정식 출시되었습니다.
 
 **[▶ Google Play에서 받기](https://play.google.com/store/apps/details?id=com.pointspot101.cleanfeed)**
+
+**[▶ Microsoft Store에서 받기 (Windows)](https://apps.microsoft.com/detail/9NPQB97HQD3B)**
 
 ### 현재 버전 v10.65
 
